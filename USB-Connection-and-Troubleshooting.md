@@ -31,7 +31,7 @@ Software recommended to be installed/downloaded before starting:
 
 First start PuTTY and you should see the basic view.  
 <!--![PuTTY Default View](http://i.imgur.com/co7yBa3.png =120x)-->
-<img src="http://i.imgur.com/co7yBa3.png" width="240px">  
+<img src="http://i.imgur.com/co7yBa3.png" width="300px">  
 To get the name of the address open device manager and look for 'Ports (COM & LPT).  
 There get down the name of USB Serial device (example 'USB Serial Device (COM3)).  
 Next in PuTTY in address type devices e.g. COM3 and speed 115200. Connection type 'serial'.  
