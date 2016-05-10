@@ -37,7 +37,7 @@ There get down the name of USB Serial device (example 'USB Serial Device (COM3))
 Next in PuTTY in address type devices e.g. COM3 and speed 115200. Connection type 'serial'.  
 (Optional) Save connection in saved sessions first by giving a name and clicking 'Save'.  
 Connect to device using bottom 'Open' button.  
-<img src="http://i.imgur.com/cvIKQQy.png" width="240px">  
+<img src="http://i.imgur.com/cvIKQQy.png" width="300px">  
   
 Currently running program can be restarted with CTRL+C and CTRL+D. CTRL+C is for cancel and CTRL+D is soft reboot.  
   
