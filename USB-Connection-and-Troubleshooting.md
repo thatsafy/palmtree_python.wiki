@@ -1,10 +1,11 @@
+## USB-Connection and Troubleshooting
 Device has an USB-connection which powers the PyBoard but also can be used for file transfer for code files or  
 to troubleshoot the device with command line output.  
 **Linux**  
 For troubleshooting/terminal output:  
 Plug in the USB-cable and open a terminal emulator of your choice.  
 To open connection type: sudo screen /dev/ttyACM0  
-## USB-Connection and Troubleshooting
+
 In case of screen not installed:  
 *  Debian-based (Ubuntu etc.): sudo apt-get install screen
 *  Red Hat-based (such as Fedora): sudo dnf install screen or sudo yum install screen
