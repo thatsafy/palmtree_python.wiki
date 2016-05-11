@@ -15,9 +15,9 @@ First row indicates current action, second row is used for additional informatio
 Default output is current angle(A) and speed(S) used and "\*" is used to exit.  
 Pressing "1" is used for configuring the angle (format "XXXX" i.e. 360 degrees is 0360), "#" enters value given.  
 Pressing "2" is used for configuring the speed (format "XXXX" i.e. 35 is 0035), "#" enter value given.  
+**Configuring speed: smaller number is faster.**  
 Keypad button "3" starts rotation.  
-Keypad button "\*" exits.  
-
+Keypad button "\*" exits.   
 **Default view**  
 
 | Button | Selection |
