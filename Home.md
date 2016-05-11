@@ -1,6 +1,6 @@
-# Palm Beach Kings
-## Raspberry Pi + PyBoard
-## 360&deg; Rotating Photo & Video Platform
+# 360&deg; Rotating Photo & Video Platform
+### Raspberry Pi + PyBoard
+### Palm Beach Kings
 
 **<a href="https://micropython.org/" target="_blank">MicroPython PyBoard</a>**  
 **<a href="https://www.python.org/" target="_blank">Python</a>**  
