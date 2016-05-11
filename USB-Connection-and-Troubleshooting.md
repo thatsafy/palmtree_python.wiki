@@ -4,7 +4,7 @@ to troubleshoot the device with command line output.
 **Linux**  
 For troubleshooting/terminal output:  
 Plug in the USB-cable and open a terminal emulator of your choice.  
-To open connection type: sudo screen /dev/ttyACM0  
+To open connection, type: sudo screen /dev/ttyACM0  
 
 In case of screen not installed:  
 *  Debian-based (Ubuntu etc.): sudo apt-get install screen
@@ -18,7 +18,7 @@ To transfer files memory stick on the PyBoard needs to be mounted first.
 Memory stick device/partition name is in format /dev/sdX1.  
 the 'X' can be determined using either lsblk or blkid. If unsure which partition is correct,  
 try unplugging the USB-cable and running previous command(s) and then compare the lists.  
-To mount the memory stick type: sudo mount /dev/sdX1 /mnt/usb (latter is the mount point which can be changed if wanted).  
+To mount the memory stick, type: sudo mount /dev/sdX1 /mnt/usb (latter is the mount point which can be changed if wanted).  
 If mount point does not exist, create one: sudo mkdir /path/to/mountpoint e.g. sudo mkdir /mnt/usb  
 Now you can start transferring files with tool you prefer. Example command for 'cp':  
 sudo cp file.py /mnt/usb
@@ -34,7 +34,7 @@ First start PuTTY and you should see the basic view.
 <img src="http://i.imgur.com/co7yBa3.png" width="300px">  
 To get the name of the address open device manager and look for 'Ports (COM & LPT).  
 There get down the name of USB Serial device (example 'USB Serial Device (COM3)).  
-Next in PuTTY in address type devices e.g. COM3 and speed 115200. Connection type 'serial'.  
+Next in PuTTY in address field, type devices e.g. COM3 and speed 115200. Connection type 'serial'.  
 (Optional) Save connection in saved sessions first by giving a name and clicking 'Save'.  
 Connect to device using bottom 'Open' button.  
 <img src="http://i.imgur.com/cvIKQQy.png" width="300px">  
