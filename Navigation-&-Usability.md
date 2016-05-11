@@ -50,7 +50,7 @@ While flash detection is active it can be stopped by pressing "\*". If platform 
 | 3    | Start flash detection |
 | *    | Exit |
 
-**Angle/Speed configuration**  
+**Angle configuration**  
 
 | Button | Selection |
 | ------ | ----------- |
